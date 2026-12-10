@@ -21,7 +21,7 @@ A self-built, AI-augmented home-lab Security Operations Centre modelled on an MS
 - **Detection engineering**: ran 5 red-team scenarios (recon, brute force, RCE, web attack, lateral movement), each through attack, gap analysis, custom Suricata and Wazuh (SIEM/XDR) rules, and re-test
 - **Cloud SOC platform**: Wazuh, Velociraptor for endpoint DFIR, and n8n workflows that sent alerts to the Claude API for severity classification and MITRE ATT&CK mapping
 - **Client environment**: Active Directory domain on Proxmox, with a Windows Server domain controller, a domain-joined Windows workstation, and intentionally vulnerable services
-- **Edge sensor**: Suricata and Zeek on a switch SPAN port, a Cowrie SSH honeypot, and a WireGuard link to the cloud platform
+- **Edge sensor**: Suricata and Zeek on a switch SPAN port, a Cowrie SSH honeypot, and a WireGuard VPN for management access
 
 ### 📂 Bootcamp capstone projects
 
